@@ -1,1 +1,1 @@
-## [Project Convention] (https://github.com/Compose-Picker/Picker/wiki/Project-Branch-Convention)
+## [Project Convention](https://github.com/Compose-Picker/Picker/wiki/Project-Branch-Convention)
