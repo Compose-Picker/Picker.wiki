@@ -1,1 +1,2 @@
-[test link](https://github.com/Compose-Picker/Picker/wiki/Branch-Convention)
+* [ BRANCH CONVENTION ](https://github.com/Compose-Picker/Picker/wiki/Branch-Convention)
+* [ CODE CONVENTION ]
