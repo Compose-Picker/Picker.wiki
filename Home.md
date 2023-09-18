@@ -1,1 +1,1 @@
-Welcome to the Picker wiki!
+## [Project Convention] (https://github.com/Compose-Picker/Picker/wiki/Project-Branch-Convention)
