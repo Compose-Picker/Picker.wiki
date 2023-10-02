@@ -146,5 +146,19 @@ fun createCoroutineScope(): CoroutineScope {
 
 - Jetpack Compose framework and Library development may use "Local" as a prefix for a CompositionLocal key name if no other, more descriptive name is suitable.
 
+### Do
+```kotlin
+// "Local" is used here as an adjective, "Theme" is the noun.
+val LocalTheme = staticCompositionLocalOf<Theme>()
+```
 
+### Don't
+```kotlin
+// "Local" is used here as a noun!
+val ThemeLocal = staticCompositionLocalOf<Theme>()
+```
+
+<br>
+
+## Stable types
 
