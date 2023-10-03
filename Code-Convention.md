@@ -1,4 +1,4 @@
-# Kotlin Style
+# 1. Kotlin Style
 ## Baseline style guidelines
 - Jetpack Compose framework development must follow the Kotlin Coding Conventions outlined at [Docs](https://kotlinlang.org/docs/reference/coding-conventions.html) as a baseline with the additional adjustments described below.
 
@@ -56,7 +56,7 @@ enum class Status {
 
 <br><br>
 
-# Compose baseline
+# 2. Compose baseline
 This section outlines guideline for @Composable functions and APIs that build on the Compose runtime capabilities. These guidelines apply to all Compose runtime-based APIs, regardless of the managed tree type.
 
 <br>
@@ -160,7 +160,7 @@ val ThemeLocal = staticCompositionLocalOf<Theme>()
 
 <br>
 
-# Stable types
+# 3. Stable types
 - Jetpack Compose framework, Library, App development must ensure in custom implementations of .equals() for @Stable types that for any two references a and b of @Stable type T, a.equals(b) must always return the same value. This implies that any future changes to a must also be reflected in b and vice versa.
 
 - Jetpack Compose framework, Library development should correctly annotate @Stable and @Immutable types that they expose as part of their public API.
