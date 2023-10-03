@@ -61,7 +61,7 @@ This section outlines guideline for @Composable functions and APIs that build on
 
 <br>
 
-## 1. Naming Unit @Compoable functions as entities
+## Naming Unit @Compoable functions as entities
 - Jetpack Compose framework, Library, App development must name any function that returns Unit and bears the @Composable annotation using PascalCase, and the name must be that of a noun, not a verb or verb phrase, nor a nouned preposition, adjective or adverb.
 
 - This guideline applies whether the function emits UI elements or not.
@@ -95,7 +95,7 @@ fun drawProfileImage(image: ImageAsset) {
 
 <br>
 
-## 2. Naming @Composable functions that return values
+## Naming @Composable functions that return values
 - Jetpack Compose framework, Library development must follow the standard [Kotlin Coding Conventions for the naming of functions](https://kotlinlang.org/docs/coding-conventions.html#function-names) for any function annotated @Composable that returns a value other than Unit.
 
 - Jetpack Compose framework, Library development must not use the factory function exemption in the Kotlin Coding Conventions for the naming of functions for naming any function annotated @Composable as a PascalCase type name matching the function's abstract return type.
