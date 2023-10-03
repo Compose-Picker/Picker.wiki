@@ -118,7 +118,7 @@ fun Style(): Style {
 
 <br>
 
-## Naming @Composable functions that remember {} the objects they return
+## 3. Naming @Composable functions that remember {} the objects they return
 - Jetpack Compose framework, Library, App development must prefix any @Composable factory function that internally remember {}s and returns a mutable object with the prefix remember.
 
 ### Do
@@ -141,7 +141,7 @@ fun createCoroutineScope(): CoroutineScope {
 
 <br>
 
-## Naming CompositionLocals
+## 4. Naming CompositionLocals
 - Jetpack Compose framework and Library development must not name CompositionLocal keys using "CompositionLocal" or "Local" as a noun suffix. CompositionLocal keys should bear a descriptive name based on their value.
 
 - Jetpack Compose framework and Library development may use "Local" as a prefix for a CompositionLocal key name if no other, more descriptive name is suitable.
@@ -160,5 +160,47 @@ val ThemeLocal = staticCompositionLocalOf<Theme>()
 
 <br>
 
-## Stable types
+# Stable types
+- Jetpack Compose framework, Library, App development must ensure in custom implementations of .equals() for @Stable types that for any two references a and b of @Stable type T, a.equals(b) must always return the same value. This implies that any future changes to a must also be reflected in b and vice versa.
+
+- Jetpack Compose framework, Library development should correctly annotate @Stable and @Immutable types that they expose as part of their public API.
+
+- Jetpack Compose framework, Library development must not remove the @Stable or @Immutable annotation from a type if it was declared with one of these annotations in a previous stable release.
+
+- Jetpack Compose framework, Library development must not add the @Stable or @Immutable annotation to an existing non-final type that was available in a previous stable release without this annotation.
+
+<br>
+
+## Emit XOR return a value
+- @Compose functions should either emit content into the composition or return a value, but not both. If a composable should offer additional control surfaces to its caller, those control surfaces or callbacks should be provided as parameters to the composable function by the caller.
+
+### Do
+```kotlin
+// Emits a text input field element that will call into the inputState
+// interface object to request changes
+@Composable
+fun InputField(inputState: InputState) {
+// ...
+
+// Communicating with the input field is not order-dependent
+val inputState = remember { InputState() }
+
+Button("Clear input", onClick = { inputState.clear() })
+
+InputField(inputState)
+```
+
+### Don't
+```kotlin
+// Emits a text input field element and returns an input value holder
+@Composable
+fun InputField(): UserInputState {
+// ...
+
+// Communicating with the InputField is made difficult
+Button("Clear input", onClick = { TODO("???") })
+val inputState = InputField()
+```
+
+<br>
 
