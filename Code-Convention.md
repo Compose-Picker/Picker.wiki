@@ -315,7 +315,7 @@ WeightedRow {
 
 <br><br>
 
-# Compose API design patterns
+# 5. Compose API design patterns
 
 ## Prefer stateless and controlled @Composable functions
 - "stateless" refers to @Composable functions that retain no state of their own, but instead accept external state parameters that are owned and provided by the caller.
