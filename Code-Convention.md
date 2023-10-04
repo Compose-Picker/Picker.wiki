@@ -43,7 +43,7 @@ const val DEFAULT_KEY_NAME = "__defaultKey"
 
 val STRUCTURALLY_EQUAL: ComparisonPolicy = StructurallyEqualsImpl(...)
 
-object ReferenceEqual : ComparisonPolicy {
+object REFERENCE_EQUAL : ComparisonPolicy {
     // ...
 }
 
