@@ -90,7 +90,7 @@ Commit messages are written explicitly to describe what work has been done.
 
 ```
  
- [Type] #ISSUE_NUMBER - Subject
+ Gitmoji [#ISSUE_NUMBER] Subject
 
  Body (optional)
 
@@ -100,7 +100,7 @@ Commit messages are written explicitly to describe what work has been done.
 
 ```
  
- [DOCS] #5 - Create Git Convention
+ 🎨 [#5] Create Git Convention
 
  - Branch Convention
  - Commit Convention
